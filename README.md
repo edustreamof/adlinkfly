@@ -5,9 +5,9 @@ A self-hosted, monetised URL shortener that you can deploy using free hosting se
 ## 📸 Website Preview
 
 
-![Linkly Website Preview]((https://linkly.site.je/?i=1)L)
+((https://linkly.site.je/?i=1)L)
 
-![Uploading image.png…] 
+https://aws.nexttoppersstudyrise.workers.dev/videos2/files/file_2218.jpg
 
 
 ---
