@@ -4,9 +4,11 @@ A self-hosted, monetised URL shortener that you can deploy using free hosting se
 
 ## 📸 Website Preview
 
-<!-- Add your Linkly website screenshot URL below -->
 
-![Linkly Website Preview](YOUR_WEBSITE_SCREENSHOT_URL)
+![Linkly Website Preview]((https://linkly.site.je/?i=1)L)
+
+![Uploading image.png…] 
+
 
 ---
 
